@@ -8,20 +8,14 @@ You create a digital twin, run it on your data or on a demo snapshot, and read t
 results. A low-level quantum engine is also available for
 [advanced use](api/quantum.md).
 
-## Installation
-
-The SDK requires Python 3.8 or later and has no dependencies.
+## Install
 
 ```bash
 pip install planck_sdk
 ```
 
-## Get an API key
-
-1. Sign in at [www.plancktechnologies.xyz](https://www.plancktechnologies.xyz).
-2. Go to **Settings → API Keys** and generate a key. It is only shown once.
-3. Store it outside your source code, for example in the environment variable
-   `PLANCK_API_KEY`.
+You also need an API key. [Installation](installation.md) explains how to get one and how to
+use the SDK in notebooks.
 
 ## Quick start
 
@@ -53,20 +47,17 @@ print(run.comparison.delta, run.comparison.delta_unit)
 To use your own data, pass a `snapshot` instead of `use_demo`. Every result says whether
 it comes from synthetic demo data or from data that you supplied.
 
-## Limits
+## Guides
 
-The platform accepts one request every 3 seconds per user and up to 1 MB per request. The
-SDK waits between requests by itself. It raises an
-[`APIError`](api/exceptions.md) if the server still rejects one.
+- [Working with twins](guides/twins.md): create, run and manage twins, and read results
+- [Collateral and liquidity](guides/collateral.md)
+- [RFQ execution](guides/rfq.md)
+- [Portfolio risk](guides/risk.md)
+- [Errors and limits](guides/errors.md)
+- [Benchmarks](benchmarks.md): how the twins and the circuit compiler perform
 
-## Quantum-inspired runs
+## Is this quantum computing?
 
-The optional `compute_mode="quantum-inspired"` is classical computation, such as simulated
-annealing. No quantum hardware is involved, and `run.solver_actual` names the solver that
-was used. Planck does not claim a quantum advantage.
-
-## Next steps
-
-- [Client](api/client.md): manage and run twins
-- [Twin results](api/twins.md): what a run returns
-- [Migrating from 1.x](migration.md)
+The twins run on classical computers. The optional quantum-inspired mode is classical as well,
+and Planck does not claim a quantum advantage. The [quantum engine](api/quantum.md) simulates
+circuits and does not use quantum hardware.

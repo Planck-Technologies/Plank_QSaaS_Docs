@@ -1,8 +1,8 @@
 site_name: Planck SDK Documentation
 site_description: Official documentation for the Planck QSaaS Python SDK.
 site_author: Planck Technologies
-repo_url: https://github.com/Planck-Technologies/internal_qsaas-planck
-repo_name: Planck-Technologies/internal_qsaas-planck
+repo_url: https://github.com/Planck-Technologies/Plank_QSaaS_Docs
+repo_name: Planck-Technologies/Plank_QSaaS_Docs
 
 theme:
   name: material
@@ -79,7 +79,14 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Migrating from 1.x: migration.md
+  - Installation: installation.md
+  - Guides:
+    - Working with twins: guides/twins.md
+    - Collateral and liquidity: guides/collateral.md
+    - RFQ execution: guides/rfq.md
+    - Portfolio risk: guides/risk.md
+    - Errors and limits: guides/errors.md
+  - Benchmarks: benchmarks.md
   - API Reference:
     - Client: api/client.md
     - Twin results: api/twins.md
@@ -88,3 +95,6 @@ nav:
       - Engine: api/quantum.md
       - Circuits: api/circuit.md
       - Results: api/result.md
+  - More:
+    - Changelog: changelog.md
+    - Migrating from 1.x: migration.md
