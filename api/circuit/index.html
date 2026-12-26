@@ -13,7 +13,7 @@
       
       
       
-        <link rel="prev" href="../client/">
+        <link rel="prev" href="../quantum/">
       
       
         <link rel="next" href="../result/">
@@ -23,18 +23,18 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Circuit - Planck SDK Documentation</title>
+        <title>Circuits - Planck SDK Documentation</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="../../assets/_mkdocstrings.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#circuit-api" class="md-skip">
+        <a href="#quantum-circuits" class="md-skip">
           Skip to content
         </a>
       
@@ -114,7 +114,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Circuit
+              Circuits
             
           </span>
         </div>
@@ -249,6 +249,25 @@
   
   
   
+  
+    <li class="md-tabs__item">
+      <a href="../../migration/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Migrating from 1.x
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
     
   
   
@@ -343,6 +362,33 @@
       
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../../migration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Migrating from 1.x
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -364,10 +410,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
             
   
   
@@ -385,8 +431,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -428,209 +474,17 @@
                 
   
   
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Circuit
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Circuit
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#planck_sdk.circuit" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        circuit
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="circuit">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.CircuitBuildOptions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        CircuitBuildOptions
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="CircuitBuildOptions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.CircuitBuildOptions.to_dict" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        to_dict
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        QuantumCircuit
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="QuantumCircuit">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.clean_qasm" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        clean_qasm
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.__repr__" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        __repr__
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.from_api_response" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        from_api_response
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.save" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        save
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.to_dict" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        to_dict
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
   
   
     <li class="md-nav__item">
-      <a href="../result/" class="md-nav__link">
+      <a href="../twins/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Result
+    Twin results
   
 
     
@@ -672,6 +526,302 @@
 
               
             
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quantum engine (advanced)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Quantum engine (advanced)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quantum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuits
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        QuantumCircuit
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="QuantumCircuit">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.clean_qasm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clean_qasm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.__repr__" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        __repr__
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.from_api_response" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        from_api_response
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        save
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.to_dict" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        to_dict
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.CircuitBuildOptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CircuitBuildOptions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CircuitBuildOptions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.CircuitBuildOptions.to_dict" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        to_dict
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../result/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -706,47 +856,7 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#planck_sdk.circuit" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        circuit
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="circuit">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.CircuitBuildOptions" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        CircuitBuildOptions
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="CircuitBuildOptions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.CircuitBuildOptions.to_dict" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        to_dict
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit" class="md-nav__link">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit" class="md-nav__link">
     <span class="md-ellipsis">
       
         QuantumCircuit
@@ -758,7 +868,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.clean_qasm" class="md-nav__link">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.clean_qasm" class="md-nav__link">
     <span class="md-ellipsis">
       
         clean_qasm
@@ -769,7 +879,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.__repr__" class="md-nav__link">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.__repr__" class="md-nav__link">
     <span class="md-ellipsis">
       
         __repr__
@@ -780,7 +890,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.from_api_response" class="md-nav__link">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.from_api_response" class="md-nav__link">
     <span class="md-ellipsis">
       
         from_api_response
@@ -791,7 +901,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.save" class="md-nav__link">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.save" class="md-nav__link">
     <span class="md-ellipsis">
       
         save
@@ -802,7 +912,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.circuit.QuantumCircuit.to_dict" class="md-nav__link">
+  <a href="#planck_sdk.quantum.circuit.QuantumCircuit.to_dict" class="md-nav__link">
     <span class="md-ellipsis">
       
         to_dict
@@ -814,6 +924,29 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.CircuitBuildOptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CircuitBuildOptions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CircuitBuildOptions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.quantum.circuit.CircuitBuildOptions.to_dict" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        to_dict
+      
+    </span>
+  </a>
   
 </li>
         
@@ -842,223 +975,26 @@
   
 
 
-<h1 id="circuit-api">Circuit API</h1>
+<h1 id="quantum-circuits">Quantum circuits</h1>
+<p>Import these classes from <code>planck_sdk.quantum</code>.</p>
 
 
-<div class="doc doc-object doc-module">
+<div class="doc doc-object doc-class">
 
 
 
-<h2 id="planck_sdk.circuit" class="doc doc-heading">
-            <code>planck_sdk.circuit</code>
+<h2 id="planck_sdk.quantum.circuit.QuantumCircuit" class="doc doc-heading">
+            <code>planck_sdk.quantum.circuit.QuantumCircuit</code>
 
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-dataclass"><code>dataclass</code></small>
+  </span>
 
 </h2>
 
+
     <div class="doc doc-contents first">
-
-        <p>planck_sdk/circuit.py
-─────────────────────────────────────────────────────────────────────────────
-Quantum circuit data structures for the Planck SDK.</p>
-<p>The SDK does NOT build QASM locally. Circuit construction happens server-side
-in lib/circuit-builder.ts (TypeScript, parametric) with an optional C++ gate-
-optimiser pass (scripts/transpile_circuit.cpp). The Python SDK sends raw input
-data to the API and receives a ready-to-run QuantumCircuit in return.</p>
-
-
-<details class="public-classes" open>
-  <summary>Public classes</summary>
-  <p>CircuitBuildOptions  — optional hints the caller may pass to run()
-QuantumCircuit       — server response; immutable after creation</p>
-</details>
-
-
-
-
-
-
-
-
-
-<div class="doc doc-children">
-
-
-
-
-
-
-
-
-
-<div class="doc doc-object doc-class">
-
-
-
-<h3 id="planck_sdk.circuit.CircuitBuildOptions" class="doc doc-heading">
-            <code>CircuitBuildOptions</code>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-dataclass"><code>dataclass</code></small>
-  </span>
-
-</h3>
-
-
-    <div class="doc doc-contents ">
-
-
-
-        <p>Optional parametric hints forwarded to the server-side circuit builder.</p>
-<p>All fields are optional — the builder derives sensible defaults from the
-uploaded dataset when a field is None.</p>
-
-
-<p><span class="doc-section-title">Attributes:</span></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Name</th>
-          <th>Type</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.CircuitBuildOptions.max_qubits">max_qubits</span></code></td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Hard cap on qubit count (2–20). Builder will not exceed this
-         even if the data profile would suggest more.</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.CircuitBuildOptions.max_depth">max_depth</span></code></td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Hint to limit ansatz/QAOA layers so depth stays manageable.</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.CircuitBuildOptions.angle_scale">angle_scale</span></code></td>
-            <td>
-                  <code><span title="float">float</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Multiply all data-derived rotation angles by this factor.
-         Use &lt; 1.0 to damp rotations, &gt; 1.0 to amplify them.</p>
-              </div>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.CircuitBuildOptions.force_layers">force_layers</span></code></td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Override the auto-computed layer count for VQE / QAOA.</p>
-              </div>
-            </td>
-          </tr>
-      </tbody>
-    </table>
-
-
-
-
-
-
-
-
-
-
-
-<div class="doc doc-children">
-
-
-
-
-
-
-
-
-
-
-<div class="doc doc-object doc-function">
-
-
-<h4 id="planck_sdk.circuit.CircuitBuildOptions.to_dict" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">to_dict</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span></code>
-
-</h4>
-
-
-    <div class="doc doc-contents ">
-
-        <p>Convert the build options to a dictionary.</p>
-
-
-    <p><span class="doc-section-title">Returns:</span></p>
-    <table>
-      <thead>
-        <tr>
-<th>Name</th>          <th>Type</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-<td><code>dict</code></td>            <td>
-                  <code><span title="dict">dict</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>The dictionary representation of the build options.</p>
-              </div>
-            </td>
-          </tr>
-      </tbody>
-    </table>
-
-
-    </div>
-
-</div>
-
-
-
-  </div>
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-class">
-
-
-
-<h3 id="planck_sdk.circuit.QuantumCircuit" class="doc doc-heading">
-            <code>QuantumCircuit</code>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-dataclass"><code>dataclass</code></small>
-  </span>
-
-</h3>
-
-
-    <div class="doc doc-contents ">
 
 
 
@@ -1076,7 +1012,7 @@ uploaded dataset when a field is None.</p>
       </thead>
       <tbody>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.qasm">qasm</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.qasm">qasm</span></code></td>
             <td>
                   <code><span title="str">str</span></code>
             </td>
@@ -1087,7 +1023,7 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.qubits">qubits</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.qubits">qubits</span></code></td>
             <td>
                   <code><span title="int">int</span></code>
             </td>
@@ -1098,7 +1034,7 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.depth">depth</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.depth">depth</span></code></td>
             <td>
                   <code><span title="int">int</span></code>
             </td>
@@ -1109,7 +1045,7 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.gate_count">gate_count</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.gate_count">gate_count</span></code></td>
             <td>
                   <code><span title="int">int</span></code>
             </td>
@@ -1120,7 +1056,7 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.gates">gates</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.gates">gates</span></code></td>
             <td>
                   <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
             </td>
@@ -1131,7 +1067,7 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.algorithm">algorithm</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.algorithm">algorithm</span></code></td>
             <td>
                   <code><span title="str">str</span></code>
             </td>
@@ -1142,7 +1078,7 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.recommended_shots">recommended_shots</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.recommended_shots">recommended_shots</span></code></td>
             <td>
                   <code><span title="int">int</span></code>
             </td>
@@ -1153,7 +1089,7 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.param_summary">param_summary</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.param_summary">param_summary</span></code></td>
             <td>
                   <code><span title="str">str</span></code>
             </td>
@@ -1164,13 +1100,26 @@ uploaded dataset when a field is None.</p>
             </td>
           </tr>
           <tr class="doc-section-item">
-            <td><code><span title="planck_sdk.circuit.QuantumCircuit.transpiled">transpiled</span></code></td>
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.transpiled">transpiled</span></code></td>
             <td>
                   <code><span title="bool">bool</span></code>
             </td>
             <td>
               <div class="doc-md-description">
                 <p>True if the C++ gate-optimiser pass was applied.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="planck_sdk.quantum.circuit.QuantumCircuit.quark_applied">quark_applied</span></code></td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>True if the Quark gate-cancellation optimizer actually
+              ran (False if disabled, unavailable, or it errored —
+              never fabricated).</p>
               </div>
             </td>
           </tr>
@@ -1199,14 +1148,14 @@ uploaded dataset when a field is None.</p>
 
 
 
-<h4 id="planck_sdk.circuit.QuantumCircuit.clean_qasm" class="doc doc-heading">
+<h3 id="planck_sdk.quantum.circuit.QuantumCircuit.clean_qasm" class="doc doc-heading">
             <code class="highlight language-python"><span class="n">clean_qasm</span><span class="p">:</span> <span class="nb">str</span></code>
 
   <span class="doc doc-labels">
       <small class="doc doc-label doc-label-property"><code>property</code></small>
   </span>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1246,10 +1195,10 @@ uploaded dataset when a field is None.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.circuit.QuantumCircuit.__repr__" class="doc doc-heading">
+<h3 id="planck_sdk.quantum.circuit.QuantumCircuit.__repr__" class="doc doc-heading">
             <code class="highlight language-python"><span class="fm">__repr__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1287,14 +1236,14 @@ uploaded dataset when a field is None.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.circuit.QuantumCircuit.from_api_response" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">from_api_response</span><span class="p">(</span><span class="n">resp</span><span class="p">:</span> <span class="nb">dict</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s1">&#39;QuantumCircuit&#39;</span></code>
+<h3 id="planck_sdk.quantum.circuit.QuantumCircuit.from_api_response" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">from_api_response</span><span class="p">(</span><span class="n">resp</span><span class="p">:</span> <span class="nb">dict</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s1">'QuantumCircuit'</span></code>
 
   <span class="doc doc-labels">
       <small class="doc doc-label doc-label-classmethod"><code>classmethod</code></small>
   </span>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1364,10 +1313,10 @@ uploaded dataset when a field is None.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.circuit.QuantumCircuit.save" class="doc doc-heading">
+<h3 id="planck_sdk.quantum.circuit.QuantumCircuit.save" class="doc doc-heading">
             <code class="highlight language-python"><span class="n">save</span><span class="p">(</span><span class="n">filepath</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1413,10 +1362,10 @@ uploaded dataset when a field is None.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.circuit.QuantumCircuit.to_dict" class="doc doc-heading">
+<h3 id="planck_sdk.quantum.circuit.QuantumCircuit.to_dict" class="doc doc-heading">
             <code class="highlight language-python"><span class="n">to_dict</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1459,6 +1408,164 @@ uploaded dataset when a field is None.</p>
 
 </div>
 
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="planck_sdk.quantum.circuit.CircuitBuildOptions" class="doc doc-heading">
+            <code>planck_sdk.quantum.circuit.CircuitBuildOptions</code>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-dataclass"><code>dataclass</code></small>
+  </span>
+
+</h2>
+
+
+    <div class="doc doc-contents first">
+
+
+
+        <p>Optional parametric hints forwarded to the server-side circuit builder.</p>
+<p>All fields are optional — the builder derives sensible defaults from the
+uploaded dataset when a field is None.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="planck_sdk.quantum.circuit.CircuitBuildOptions.max_qubits">max_qubits</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Hard cap on qubit count (2–20). Builder will not exceed this
+         even if the data profile would suggest more.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="planck_sdk.quantum.circuit.CircuitBuildOptions.max_depth">max_depth</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Hint to limit ansatz/QAOA layers so depth stays manageable.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="planck_sdk.quantum.circuit.CircuitBuildOptions.angle_scale">angle_scale</span></code></td>
+            <td>
+                  <code><span title="float">float</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Multiply all data-derived rotation angles by this factor.
+         Use &lt; 1.0 to damp rotations, &gt; 1.0 to amplify them.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="planck_sdk.quantum.circuit.CircuitBuildOptions.force_layers">force_layers</span></code></td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Override the auto-computed layer count for VQE / QAOA.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="planck_sdk.quantum.circuit.CircuitBuildOptions.quark_optimizer">quark_optimizer</span></code></td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Whether to run the Quark gate-cancellation optimizer
+         pass after circuit generation. Defaults to True (on) —
+         pass False (or 0 via <code>run(..., quark_optimizer=0)</code>) to
+         get the raw, un-optimized circuit.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.quantum.circuit.CircuitBuildOptions.to_dict" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">to_dict</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Convert the build options to a dictionary.</p>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+<th>Name</th>          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+<td><code>dict</code></td>            <td>
+                  <code><span title="dict">dict</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The dictionary representation of the build options.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
 
 
 
@@ -1522,10 +1629,10 @@ uploaded dataset when a field is None.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

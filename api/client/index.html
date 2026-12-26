@@ -13,17 +13,17 @@
       
       
       
-        <link rel="prev" href="../..">
+        <link rel="prev" href="../../migration/">
       
       
-        <link rel="next" href="../circuit/">
+        <link rel="next" href="../twins/">
       
       
         
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="../../assets/_mkdocstrings.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#client-api" class="md-skip">
+        <a href="#client" class="md-skip">
           Skip to content
         </a>
       
@@ -249,6 +249,25 @@
   
   
   
+  
+    <li class="md-tabs__item">
+      <a href="../../migration/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Migrating from 1.x
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
     
   
   
@@ -343,6 +362,33 @@
       
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../../migration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Migrating from 1.x
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
     
   
   
@@ -364,10 +410,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
             
   
   
@@ -385,8 +431,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_2">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -463,18 +509,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#planck_sdk.client" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        client
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="client">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#planck_sdk.client.PlanckUser" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -498,10 +532,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.generate_circuit" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.clear_executions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        generate_circuit
+        clear_executions
       
     </span>
   </a>
@@ -509,10 +543,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.get_digital_twin" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.create_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        get_digital_twin
+        create_twin
       
     </span>
   </a>
@@ -520,10 +554,65 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.get_recommendations" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.delete_execution" class="md-nav__link">
     <span class="md-ellipsis">
       
-        get_recommendations
+        delete_execution
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.delete_twin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_twin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.duplicate_twin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        duplicate_twin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.get_finance_runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_finance_runs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.get_twin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_twin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.get_usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_usage
       
     </span>
   </a>
@@ -542,10 +631,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.list_digital_twins" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.list_executions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        list_digital_twins
+        list_executions
       
     </span>
   </a>
@@ -553,10 +642,32 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.list_executions" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.list_finance_modules" class="md-nav__link">
     <span class="md-ellipsis">
       
-        list_executions
+        list_finance_modules
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.list_modules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_modules
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.list_twins" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_twins
       
     </span>
   </a>
@@ -575,10 +686,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.run" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.publish_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        run
+        publish_twin
       
     </span>
   </a>
@@ -586,10 +697,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.simulate" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.run_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        simulate
+        run_twin
       
     </span>
   </a>
@@ -597,10 +708,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.transpile" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.unpublish_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        transpile
+        unpublish_twin
       
     </span>
   </a>
@@ -608,18 +719,13 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.visualize" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.update_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        visualize
+        update_twin
       
     </span>
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
         
@@ -644,42 +750,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../circuit/" class="md-nav__link">
+      <a href="../twins/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Circuit
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../result/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Result
+    Twin results
   
 
     
@@ -721,6 +799,155 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quantum engine (advanced)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Quantum engine (advanced)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quantum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../circuit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../result/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -755,18 +982,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#planck_sdk.client" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        client
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="client">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#planck_sdk.client.PlanckUser" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -790,10 +1005,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.generate_circuit" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.clear_executions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        generate_circuit
+        clear_executions
       
     </span>
   </a>
@@ -801,10 +1016,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.get_digital_twin" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.create_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        get_digital_twin
+        create_twin
       
     </span>
   </a>
@@ -812,10 +1027,65 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.get_recommendations" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.delete_execution" class="md-nav__link">
     <span class="md-ellipsis">
       
-        get_recommendations
+        delete_execution
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.delete_twin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_twin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.duplicate_twin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        duplicate_twin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.get_finance_runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_finance_runs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.get_twin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_twin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.get_usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_usage
       
     </span>
   </a>
@@ -834,10 +1104,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.list_digital_twins" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.list_executions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        list_digital_twins
+        list_executions
       
     </span>
   </a>
@@ -845,10 +1115,32 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.list_executions" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.list_finance_modules" class="md-nav__link">
     <span class="md-ellipsis">
       
-        list_executions
+        list_finance_modules
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.list_modules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_modules
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#planck_sdk.client.PlanckUser.list_twins" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_twins
       
     </span>
   </a>
@@ -867,10 +1159,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.run" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.publish_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        run
+        publish_twin
       
     </span>
   </a>
@@ -878,10 +1170,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.simulate" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.run_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        simulate
+        run_twin
       
     </span>
   </a>
@@ -889,10 +1181,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.transpile" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.unpublish_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        transpile
+        unpublish_twin
       
     </span>
   </a>
@@ -900,18 +1192,13 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#planck_sdk.client.PlanckUser.visualize" class="md-nav__link">
+  <a href="#planck_sdk.client.PlanckUser.update_twin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        visualize
+        update_twin
       
     </span>
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
         
@@ -940,59 +1227,33 @@
   
 
 
-<h1 id="client-api">Client API</h1>
-
-
-<div class="doc doc-object doc-module">
-
-
-
-<h2 id="planck_sdk.client" class="doc doc-heading">
-            <code>planck_sdk.client</code>
-
-
-</h2>
-
-    <div class="doc doc-contents first">
-
-        <p>Planck SDK Client - Main interface for interacting with Planck Platform</p>
-<p>Install with: pip install planck_sdk</p>
-
-
-
-
-
-
-
-
-
-
-<div class="doc doc-children">
-
-
-
-
-
-
-
+<h1 id="client">Client</h1>
+<p><code>PlanckUser</code> is the entry point of the SDK. Methods that are deprecated since 2.0 are not
+listed here, see <a href="../../migration/">Migrating from 1.x</a>.</p>
 
 
 <div class="doc doc-object doc-class">
 
 
 
-<h3 id="planck_sdk.client.PlanckUser" class="doc doc-heading">
-            <code>PlanckUser</code>
+<h2 id="planck_sdk.client.PlanckUser" class="doc doc-heading">
+            <code>planck_sdk.client.PlanckUser</code>
 
 
-</h3>
+</h2>
 
 
-    <div class="doc doc-contents ">
+    <div class="doc doc-contents first">
+            <p class="doc doc-class-bases">
+              Bases: <code><span title="planck_sdk._legacy.LegacyShims">LegacyShims</span></code></p>
 
 
 
-        <p>Main user interface for interacting with the Planck Quantum Digital Twins Platform.</p>
+        <p>Main user interface for the Planck Hybrid Computing Digital Twins Platform.</p>
+<p>Twins are the primary API: create a twin, run it against your data (or the
+labeled demo snapshot), and read typed results (TwinRun). The low-level
+quantum engine is available under the advanced <code>.quantum</code> namespace for
+users who need raw QASM-level control — it is not the recommended path.</p>
 
 
 <p><span class="doc-section-title">Parameters:</span></p>
@@ -1065,8 +1326,8 @@
 <blockquote>
 <p>from planck_sdk import PlanckUser
 user = PlanckUser(api_key="sk_live_xxx")
-result = user.run(data=[1,2,3], algorithm="grover")
-print(result.counts)</p>
+run = user.run_twin(module_id="risk-scenario", use_demo=True)
+print(run.kpis, run.comparison)</p>
 </blockquote>
 </blockquote>
 </blockquote>
@@ -1095,10 +1356,10 @@ print(result.counts)</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.__repr__" class="doc doc-heading">
+<h3 id="planck_sdk.client.PlanckUser.__repr__" class="doc doc-heading">
             <code class="highlight language-python"><span class="fm">__repr__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1136,22 +1397,19 @@ print(result.counts)</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.generate_circuit" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">generate_circuit</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="n">Union</span><span class="p">[</span><span class="n">List</span><span class="p">,</span> <span class="n">Dict</span><span class="p">],</span> <span class="n">algorithm</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;vqe&#39;</span><span class="p">,</span> <span class="n">qubits</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">build_options</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">CircuitBuildOptions</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">sample_count_hint</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">QuantumCircuit</span></code>
+<h3 id="planck_sdk.client.PlanckUser.clear_executions" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">clear_executions</span><span class="p">(</span><span class="n">confirm</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
 
-        <p>Generate a parametric quantum circuit without executing it.</p>
-<p>Circuit angles, register sizes, and layer counts are derived from
-<code>data</code> by the server-side circuit-builder.  Pass <code>build_options</code>
-to constrain or tune the parametrisation (max qubits, angle scale, etc.).</p>
-<p>For large datasets the SDK automatically samples before sending so the
-payload stays within the API 1 MB / 10 K limit.  Pass
-<code>sample_count_hint</code> to tell the server the true dataset size so
-circuit scaling (qubits, layers, data_scale) is correct.</p>
+        <p>Delete ALL of your own executions and their stored data.</p>
+<p>This is destructive and irreversible, so it requires an explicit
+<code>confirm=True</code> — calling it with no arguments always raises instead
+of deleting anything. Does not refund already-consumed
+execution/compute quota.</p>
 
 
 <p><span class="doc-section-title">Parameters:</span></p>
@@ -1167,87 +1425,18 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                <code>data</code>
+                <code>confirm</code>
             </td>
             <td>
-                  <code><span title="typing.Union">Union</span>[<span title="typing.List">List</span>, <span title="typing.Dict">Dict</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Input dataset (list or dict, already sampled).</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>algorithm</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
+                  <code><span title="bool">bool</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>'vqe' | 'grover' | 'qaoa' | 'bell' | 'shor'.</p>
+                <p>Must be True to proceed.</p>
               </div>
             </td>
             <td>
-                  <code>&#39;vqe&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>qubits</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Optional qubit count hint (auto-derived if None).</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>build_options</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="CircuitBuildOptions
-
-
-  
-      dataclass
-   (planck_sdk.circuit.CircuitBuildOptions)" href="../circuit/#planck_sdk.circuit.CircuitBuildOptions">CircuitBuildOptions</a>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Optional CircuitBuildOptions for parametric control.</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>sample_count_hint</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>True row count before sampling (for circuit scaling).</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
+                  <code>False</code>
             </td>
           </tr>
       </tbody>
@@ -1265,16 +1454,44 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><a class="autorefs autorefs-internal" title="QuantumCircuit
-
-
-  
-      dataclass
-   (planck_sdk.circuit.QuantumCircuit)" href="../circuit/#planck_sdk.circuit.QuantumCircuit">QuantumCircuit</a></code>
+                  <code><span title="int">int</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>QuantumCircuit with data-derived QASM, data_scale, and paramSummary.</p>
+                <p>Number of executions deleted.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<p><span class="doc-section-title">Raises:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ValidationError (planck_sdk.exceptions.ValidationError)" href="../exceptions/#planck_sdk.exceptions.ValidationError">ValidationError</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If confirm is not True.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="APIError (planck_sdk.exceptions.APIError)" href="../exceptions/#planck_sdk.exceptions.APIError">APIError</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If the request fails.</p>
               </div>
             </td>
           </tr>
@@ -1289,15 +1506,17 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.get_digital_twin" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">get_digital_twin</span><span class="p">(</span><span class="n">algorithm</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">circuit_info</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">execution_results</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">backend_config</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">input_data</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
+<h3 id="planck_sdk.client.PlanckUser.create_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">create_twin</span><span class="p">(</span><span class="n">module_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">description</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">tags</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">config</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">visibility</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'private'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
 
-        <p>Generate AI-powered insights about circuit execution.</p>
+        <p>Create a saved, reusable twin instance from a module/preset.</p>
+<p>Twins are private by default. Use <code>publish_twin()</code> to explicitly
+share the definition (never data/results) with the community.</p>
 
 
 <p><span class="doc-section-title">Parameters:</span></p>
@@ -1313,14 +1532,14 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                <code>algorithm</code>
+                <code>module_id</code>
             </td>
             <td>
                   <code><span title="str">str</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Algorithm type used</p>
+                <p>A module id from list_modules() (validated server-side).</p>
               </div>
             </td>
             <td>
@@ -1329,14 +1548,14 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>circuit_info</code>
+                <code>name</code>
             </td>
             <td>
-                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+                  <code><span title="str">str</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Circuit metadata (qubits, gates, depth)</p>
+                <p>Display name for the twin.</p>
               </div>
             </td>
             <td>
@@ -1345,30 +1564,48 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>execution_results</code>
+                <code>description</code>
             </td>
             <td>
-                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Results from execution (probabilities, counts)</p>
+                <p>Optional description.</p>
               </div>
             </td>
             <td>
-                <em>required</em>
+                  <code>None</code>
             </td>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>backend_config</code>
+                <code>tags</code>
+            </td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.List">List</span>[<span title="str">str</span>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Free-form vertical tags (lowercase slugs, e.g. "finance",
+"logistics", "energy") — any well-formed tag is accepted so
+presets from future verticals coexist without code changes.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>config</code>
             </td>
             <td>
                   <code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Backend configuration used</p>
+                <p>Optional default config, e.g. <code>{"scenario": {...}}</code>.</p>
               </div>
             </td>
             <td>
@@ -1377,18 +1614,18 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>input_data</code>
+                <code>visibility</code>
             </td>
             <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="typing.Any">Any</span>]</code>
+                  <code><span title="str">str</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Original input data</p>
+                <p>"private" (default) or "public".</p>
               </div>
             </td>
             <td>
-                  <code>None</code>
+                  <code>&#39;private&#39;</code>
             </td>
           </tr>
       </tbody>
@@ -1410,7 +1647,7 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Dict with digital twin insights and recommendations</p>
+                <p>The created twin record dict.</p>
               </div>
             </td>
           </tr>
@@ -1425,15 +1662,17 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.get_recommendations" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">get_recommendations</span><span class="p">(</span><span class="n">qubits</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">depth</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">gate_count</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">algorithm</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">data_size</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
+<h3 id="planck_sdk.client.PlanckUser.delete_execution" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">delete_execution</span><span class="p">(</span><span class="n">execution_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
 
-        <p>Get ML-powered recommendations for shots and backend.</p>
+        <p>Delete one of your own executions and its stored circuit/result data.</p>
+<p>Does not refund already-consumed execution/compute quota — only
+future executions are affected.</p>
 
 
 <p><span class="doc-section-title">Parameters:</span></p>
@@ -1449,78 +1688,14 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                <code>qubits</code>
-            </td>
-            <td>
-                  <code><span title="int">int</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Number of qubits</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>depth</code>
-            </td>
-            <td>
-                  <code><span title="int">int</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Circuit depth</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>gate_count</code>
-            </td>
-            <td>
-                  <code><span title="int">int</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Number of gates</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>algorithm</code>
+                <code>execution_id</code>
             </td>
             <td>
                   <code><span title="str">str</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Algorithm type</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>data_size</code>
-            </td>
-            <td>
-                  <code><span title="int">int</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Size of input data</p>
+                <p>The id of the execution to delete (must belong to you).</p>
               </div>
             </td>
             <td>
@@ -1542,11 +1717,44 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+                  <code><span title="bool">bool</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Dict with recommended shots, backend, and confidence</p>
+                <p>True on success.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<p><span class="doc-section-title">Raises:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="ValidationError (planck_sdk.exceptions.ValidationError)" href="../exceptions/#planck_sdk.exceptions.ValidationError">ValidationError</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If execution_id is empty.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="APIError (planck_sdk.exceptions.APIError)" href="../exceptions/#planck_sdk.exceptions.APIError">APIError</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If the execution doesn't exist, isn't yours, or the request fails.</p>
               </div>
             </td>
           </tr>
@@ -1561,10 +1769,200 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.health_check" class="doc doc-heading">
+<h3 id="planck_sdk.client.PlanckUser.delete_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">delete_twin</span><span class="p">(</span><span class="n">twin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Delete one of your own saved twins (and its snapshots/runs).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.duplicate_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">duplicate_twin</span><span class="p">(</span><span class="n">twin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Copy a published community twin's definition into your own private space.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.get_finance_runs" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">get_finance_runs</span><span class="p">(</span><span class="n">module_id</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>List this user's past finance-twin runs (tenant-isolated server-side).</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>module_id</code>
+            </td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional filter — a module id from list_modules().</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>List of past run summaries (most recent first).</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.get_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">get_twin</span><span class="p">(</span><span class="n">twin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Fetch a single twin definition (yours, or any published one).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.get_usage" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">get_usage</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Get this account's current plan, quota usage, storage, and reset date.</p>
+<p>This is a pure read — it never calls into the execution/quota
+reservation path, so checking your usage never consumes execution
+quota or triggers rate limiting.</p>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Dict with 'plan', 'limits', 'used' (executions/computeMs/storageBytes),</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>'remaining' (same shape), and 'resetAt' (ISO timestamp of the next</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>billing-cycle reset).</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.health_check" class="doc doc-heading">
             <code class="highlight language-python"><span class="n">health_check</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1625,67 +2023,10 @@ circuit scaling (qubits, layers, data_scale) is correct.</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.list_digital_twins" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">list_digital_twins</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span></code>
-
-</h4>
-
-
-    <div class="doc doc-contents ">
-
-        <p>Return all digital twins belonging to the authenticated user.</p>
-
-
-<details class="each-item-in-the-returned-list-contains" open>
-  <summary>Each item in the returned list contains</summary>
-  <p>id          — UUID used as <code>digital_twin_id</code> in run()
-name        — human-readable label
-description — optional description
-created_at  — ISO-8601 timestamp</p>
-</details>        <p>Example::</p>
-<div class="language-text highlight"><pre><span></span><code>twins = user.list_digital_twins()
-for t in twins:
-    print(t[&quot;id&quot;], t[&quot;name&quot;])
-
-# Then use an id in run():
-result = user.run(data, digital_twin_id=twins[0][&quot;id&quot;])
-</code></pre></div>
-
-
-    <p><span class="doc-section-title">Returns:</span></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Type</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-            <td>
-                  <code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>List of digital twin dicts, empty list if none exist.</p>
-              </div>
-            </td>
-          </tr>
-      </tbody>
-    </table>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h4 id="planck_sdk.client.PlanckUser.list_executions" class="doc doc-heading">
+<h3 id="planck_sdk.client.PlanckUser.list_executions" class="doc doc-heading">
             <code class="highlight language-python"><span class="n">list_executions</span><span class="p">(</span><span class="n">limit</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">20</span><span class="p">,</span> <span class="n">offset</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">status</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1786,10 +2127,161 @@ result = user.run(data, digital_twin_id=twins[0][&quot;id&quot;])
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.ping" class="doc doc-heading">
+<h3 id="planck_sdk.client.PlanckUser.list_finance_modules" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">list_finance_modules</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Alias for list_modules() (all current modules are finance vertical).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.list_modules" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">list_modules</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>List the twin modules available on the SERVER (id, name, description,
+clientProfile). This is the source of truth — the SDK keeps no local
+module registry, so modules from new verticals work without an SDK
+release. Unknown module ids are rejected server-side.</p>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>List of dicts with 'id', 'name', 'description', 'clientProfile'.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.list_twins" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">list_twins</span><span class="p">(</span><span class="n">scope</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'mine'</span><span class="p">,</span> <span class="n">tag</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>List twin definitions.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>scope</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>"mine" (default, your own twins) or "public" (community-
+published twins).</p>
+              </div>
+            </td>
+            <td>
+                  <code>&#39;mine&#39;</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>tag</code>
+            </td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional tag filter (e.g. "finance").</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>List of twin record dicts.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.ping" class="doc doc-heading">
             <code class="highlight language-python"><span class="n">ping</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">bool</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
@@ -1827,19 +2319,38 @@ result = user.run(data, digital_twin_id=twins[0][&quot;id&quot;])
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.run" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">run</span><span class="p">(</span><span class="n">data</span><span class="p">:</span> <span class="n">Union</span><span class="p">[</span><span class="n">List</span><span class="p">,</span> <span class="n">Dict</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">algorithm</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;vqe&#39;</span><span class="p">,</span> <span class="n">shots</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span> <span class="n">error_mitigation</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span> <span class="n">circuit_name</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">target_latency</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">qubits</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">digital_twin_id</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">build_options</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">CircuitBuildOptions</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">wait</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">scenario_name</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">scenario_type</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">objective</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">risk_tolerance</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">execution_strategy</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ExecutionResult</span></code>
+<h3 id="planck_sdk.client.PlanckUser.publish_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">publish_twin</span><span class="p">(</span><span class="n">twin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
 
-        <p>Generate and execute a parametric quantum circuit from input data.</p>
-<p>The circuit is built server-side by lib/circuit-builder.ts: gate angles,
-register sizes, and layer counts are all derived from the uploaded dataset.
-Pass <code>build_options</code> (CircuitBuildOptions) to override defaults such as
-max qubit count, angle scaling, or layer count.</p>
+        <p>Publish your twin's current definition as a community preset.
+Never shares data, snapshots, run results, or keys — only the
+reusable definition (name/description/tags/config).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="planck_sdk.client.PlanckUser.run_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">run_twin</span><span class="p">(</span><span class="n">twin_id</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">module_id</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">scenario</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">snapshot</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">use_demo</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">compute_mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">'classical'</span><span class="p">,</span> <span class="n">seed</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">twin_name</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">scale</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">execution_mode</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">TwinRun</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Run a digital twin — either a saved twin (<code>twin_id</code>, from
+<code>create_twin()</code>/<code>list_twins()</code>) or an ad-hoc/demo run of a built-in
+module (<code>module_id</code>). This is the single public execution primitive
+for twins; there is no separate run_twin()/my_twin_run() split.</p>
 
 
 <p><span class="doc-section-title">Parameters:</span></p>
@@ -1855,94 +2366,15 @@ max qubit count, angle scaling, or layer count.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                <code>data</code>
-            </td>
-            <td>
-                  <code><span title="typing.Union">Union</span>[<span title="typing.List">List</span>, <span title="typing.Dict">Dict</span>, <span title="str">str</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Input data (list, dict, or file path to CSV/JSON).</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>algorithm</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>'vqe' | 'grover' | 'qaoa' | 'bell' | 'shor'.</p>
-              </div>
-            </td>
-            <td>
-                  <code>&#39;vqe&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>shots</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Measurement shots (auto-tuned by RL when None).</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>backend</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>'auto' | 'quantum_inspired_gpu' | 'hpc_gpu' | 'quantum_qpu'.</p>
-              </div>
-            </td>
-            <td>
-                  <code>&#39;auto&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>error_mitigation</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>'auto' | 'none' | 'low' | 'medium' | 'high'.</p>
-              </div>
-            </td>
-            <td>
-                  <code>&#39;auto&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>circuit_name</code>
+                <code>twin_id</code>
             </td>
             <td>
                   <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Optional label for the execution log.</p>
+                <p>ID of a saved twin (reused across runs — never creates
+a duplicate twin). Takes precedence over <code>module_id</code>.</p>
               </div>
             </td>
             <td>
@@ -1951,48 +2383,15 @@ max qubit count, angle scaling, or layer count.</p>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>target_latency</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Latency hint in ms (affects backend selection).</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>qubits</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Qubit hint — builder may exceed if data requires it.</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>digital_twin_id</code>
+                <code>module_id</code>
             </td>
             <td>
                   <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>ID of a digital twin to link this execution to.
-Pass None, 0, or '' to leave unlinked (default).
-Use list_digital_twins() to see available IDs.</p>
+                <p>A module id from list_modules(), for an ad-hoc/demo
+run when you don't want to save a twin first.</p>
               </div>
             </td>
             <td>
@@ -2001,19 +2400,14 @@ Use list_digital_twins() to see available IDs.</p>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>build_options</code>
+                <code>scenario</code>
             </td>
             <td>
-                  <code><span title="typing.Optional">Optional</span>[<a class="autorefs autorefs-internal" title="CircuitBuildOptions
-
-
-  
-      dataclass
-   (planck_sdk.circuit.CircuitBuildOptions)" href="../circuit/#planck_sdk.circuit.CircuitBuildOptions">CircuitBuildOptions</a>]</code>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Fine-grained parametric hints (CircuitBuildOptions).</p>
+                <p>Module-specific scenario parameters (see API docs).</p>
               </div>
             </td>
             <td>
@@ -2022,271 +2416,107 @@ Use list_digital_twins() to see available IDs.</p>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>wait</code>
+                <code>snapshot</code>
+            </td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Module-specific snapshot data. Required unless
+use_demo=True, in which case a small reproducible synthetic
+demo snapshot is used server-side.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>use_demo</code>
             </td>
             <td>
                   <code><span title="bool">bool</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Block until execution completes (default: True).</p>
+                <p>Use the built-in synthetic demo snapshot instead of
+<code>snapshot</code>. Demo results are always marked <code>isSynthetic</code>.</p>
               </div>
             </td>
             <td>
-                  <code>True</code>
+                  <code>False</code>
             </td>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>scenario_name</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Optional human-readable label for this scenario
-                (e.g. 'Peak Load 2026').</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>scenario_type</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>One of 'Baseline' | 'Stress test' | 'Optimization' |
-                'Risk analysis' | 'Custom'.</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>objective</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>One of 'minimize_runtime' | 'maximize_reliability' |
-                'minimize_cost' | 'maximize_accuracy' | 'balanced'.</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>risk_tolerance</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>One of 'conservative' | 'balanced' | 'aggressive'.</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>execution_strategy</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>One of 'single' | 'batch' | 'compare'.</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-      </tbody>
-    </table>
-
-
-    <p><span class="doc-section-title">Returns:</span></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Type</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-            <td>
-                  <code><a class="autorefs autorefs-internal" title="ExecutionResult
-
-
-  
-      dataclass
-   (planck_sdk.result.ExecutionResult)" href="../result/#planck_sdk.result.ExecutionResult">ExecutionResult</a></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>ExecutionResult with counts, fidelity, and ML tuning metadata.</p>
-              </div>
-            </td>
-          </tr>
-      </tbody>
-    </table>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h4 id="planck_sdk.client.PlanckUser.simulate" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">simulate</span><span class="p">(</span><span class="n">qasm</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">shots</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1024</span><span class="p">,</span> <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;auto&#39;</span><span class="p">,</span> <span class="n">error_mitigation</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;medium&#39;</span><span class="p">,</span> <span class="n">circuit_name</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">algorithm</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;vqe&#39;</span><span class="p">,</span> <span class="n">qubits</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ExecutionResult</span></code>
-
-</h4>
-
-
-    <div class="doc doc-contents ">
-
-        <p>Execute a raw QASM circuit directly (skip generate-circuit step).</p>
-
-
-<p><span class="doc-section-title">Parameters:</span></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Name</th>
-          <th>Type</th>
-          <th>Description</th>
-          <th>Default</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-            <td>
-                <code>qasm</code>
+                <code>compute_mode</code>
             </td>
             <td>
                   <code><span title="str">str</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>OpenQASM 2.0 code to execute</p>
+                <p>'classical' (default) or 'quantum-inspired' to
+additionally run the honestly-labeled experimental route.
+(Simulated annealing is a classical, quantum-<em>inspired</em>
+heuristic — never a real quantum-hardware execution.)</p>
               </div>
             </td>
             <td>
-                <em>required</em>
+                  <code>&#39;classical&#39;</code>
             </td>
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>shots</code>
-            </td>
-            <td>
-                  <code><span title="int">int</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Number of measurement shots (1-100000)</p>
-              </div>
-            </td>
-            <td>
-                  <code>1024</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>backend</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Execution backend ('auto', 'quantum_inspired_gpu', 'hpc_gpu', 'quantum_qpu')</p>
-              </div>
-            </td>
-            <td>
-                  <code>&#39;auto&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>error_mitigation</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Error mitigation level ('auto', 'none', 'low', 'medium', 'high').
-'auto' uses RL-driven selection based on historical executions.</p>
-              </div>
-            </td>
-            <td>
-                  <code>&#39;medium&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>circuit_name</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Optional name for the execution</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>algorithm</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Algorithm label for logging ('vqe', 'grover', 'qaoa', 'qft', 'bell', 'shor')</p>
-              </div>
-            </td>
-            <td>
-                  <code>&#39;vqe&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>qubits</code>
+                <code>seed</code>
             </td>
             <td>
                   <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Number of qubits (auto-extracted from QASM if None)</p>
+                <p>Optional explicit seed for reproducibility.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>twin_name</code>
+            </td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Display name when creating an ephemeral ad-hoc twin
+(ignored when <code>twin_id</code> is given — the saved twin's own name
+is used instead).</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>scale</code>
+            </td>
+            <td>
+                  <code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional business-scale inputs that turn the run's
+technical delta into annualized money in the business rows,
+e.g. {"fundingRatePct": 4.0} (collateral: annualized funding
+cost of immobilized capital), {"bookSize": ..., "annualFrequency": ...},
+{"adv": ..., "tradingDaysPerYear": ...} (RFQ). Only positive
+finite numbers are kept server-side.</p>
               </div>
             </td>
             <td>
@@ -2308,16 +2538,76 @@ Use list_digital_twins() to see available IDs.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><a class="autorefs autorefs-internal" title="ExecutionResult
+                  <code><a class="autorefs autorefs-internal" title="planck_sdk.twins.TwinRun
 
 
   
       dataclass
-   (planck_sdk.result.ExecutionResult)" href="../result/#planck_sdk.result.ExecutionResult">ExecutionResult</a></code>
+  " href="../twins/#planck_sdk.twins.TwinRun">TwinRun</a></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>ExecutionResult with counts, fidelity, error_mitigation, ml_tuning, and metadata.</p>
+                <p>TwinRun — typed result: kpis, result, comparison (traditional</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="planck_sdk.twins.TwinRun
+
+
+  
+      dataclass
+  " href="../twins/#planck_sdk.twins.TwinRun">TwinRun</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>baseline vs Planck), business rows, insights, warnings, lineage,</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="planck_sdk.twins.TwinRun
+
+
+  
+      dataclass
+  " href="../twins/#planck_sdk.twins.TwinRun">TwinRun</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>is_synthetic + synthetic_disclaimer, execution_mode, solver_actual.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="planck_sdk.twins.TwinRun
+
+
+  
+      dataclass
+  " href="../twins/#planck_sdk.twins.TwinRun">TwinRun</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Module ids are validated by the SERVER (see list_modules()), so</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="planck_sdk.twins.TwinRun
+
+
+  
+      dataclass
+  " href="../twins/#planck_sdk.twins.TwinRun">TwinRun</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>new verticals work without an SDK release.</p>
               </div>
             </td>
           </tr>
@@ -2325,103 +2615,7 @@ Use list_digital_twins() to see available IDs.</p>
     </table>
 
 
-<details class="example" open>
-  <summary>Example</summary>
-  <blockquote>
-<blockquote>
-<blockquote>
-<p>result = user.simulate(
-...     qasm='OPENQASM 2.0;\ninclude "qelib1.inc";\nqreg q[2];\ncreg c[2];\nh q[0];\ncx q[0],q[1];\nmeasure q -&gt; c;',
-...     shots=2048,
-... )
-print(result.counts)</p>
-</blockquote>
-</blockquote>
-</blockquote>
-</details>
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h4 id="planck_sdk.client.PlanckUser.transpile" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">transpile</span><span class="p">(</span><span class="n">qasm</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">backend</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;quantum_qpu&#39;</span><span class="p">,</span> <span class="n">qubits</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
-
-</h4>
-
-
-    <div class="doc doc-contents ">
-
-        <p>Transpile a circuit for a specific backend topology.</p>
-
-
-<p><span class="doc-section-title">Parameters:</span></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Name</th>
-          <th>Type</th>
-          <th>Description</th>
-          <th>Default</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-            <td>
-                <code>qasm</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>OpenQASM 2.0 code</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>backend</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Target backend</p>
-              </div>
-            </td>
-            <td>
-                  <code>&#39;quantum_qpu&#39;</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>qubits</code>
-            </td>
-            <td>
-                  <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Number of qubits</p>
-              </div>
-            </td>
-            <td>
-                  <code>None</code>
-            </td>
-          </tr>
-      </tbody>
-    </table>
-
-
-    <p><span class="doc-section-title">Returns:</span></p>
+<p><span class="doc-section-title">Raises:</span></p>
     <table>
       <thead>
         <tr>
@@ -2432,11 +2626,23 @@ print(result.counts)</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+                  <code><a class="autorefs autorefs-internal" title="ValidationError (planck_sdk.exceptions.ValidationError)" href="../exceptions/#planck_sdk.exceptions.ValidationError">ValidationError</a></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Dict with transpiled QASM and metadata</p>
+                <p>If neither <code>twin_id</code> nor <code>module_id</code> is given,
+or neither snapshot nor use_demo.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="APIError (planck_sdk.exceptions.APIError)" href="../exceptions/#planck_sdk.exceptions.APIError">APIError</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>On unknown module (server-side), quota/rate-limit or
+server errors.</p>
               </div>
             </td>
           </tr>
@@ -2451,83 +2657,38 @@ print(result.counts)</p>
 <div class="doc doc-object doc-function">
 
 
-<h4 id="planck_sdk.client.PlanckUser.visualize" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">visualize</span><span class="p">(</span><span class="n">qasm</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
+<h3 id="planck_sdk.client.PlanckUser.unpublish_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">unpublish_twin</span><span class="p">(</span><span class="n">twin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
 
-</h4>
+</h3>
 
 
     <div class="doc doc-contents ">
 
-        <p>Generate an SVG visualization of a quantum circuit.</p>
-
-
-<p><span class="doc-section-title">Parameters:</span></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Name</th>
-          <th>Type</th>
-          <th>Description</th>
-          <th>Default</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-            <td>
-                <code>qasm</code>
-            </td>
-            <td>
-                  <code><span title="str">str</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>OpenQASM 2.0 code</p>
-              </div>
-            </td>
-            <td>
-                <em>required</em>
-            </td>
-          </tr>
-      </tbody>
-    </table>
-
-
-    <p><span class="doc-section-title">Returns:</span></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Type</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-            <td>
-                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Dict with SVG image data and stats</p>
-              </div>
-            </td>
-          </tr>
-      </tbody>
-    </table>
+        <p>Make a previously-published twin private again.</p>
 
 
     </div>
 
 </div>
 
+<div class="doc doc-object doc-function">
 
 
-  </div>
+<h3 id="planck_sdk.client.PlanckUser.update_twin" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">update_twin</span><span class="p">(</span><span class="n">twin_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">description</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">tags</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">config</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Update your own twin's definition (name/description/tags/config).</p>
+
 
     </div>
 
 </div>
-
 
 
 
@@ -2591,10 +2752,10 @@ print(result.counts)</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
