@@ -79,8 +79,12 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Migrating from 1.x: migration.md
   - API Reference:
     - Client: api/client.md
-    - Circuit: api/circuit.md
-    - Result: api/result.md
+    - Twin results: api/twins.md
     - Exceptions: api/exceptions.md
+    - Quantum engine (advanced):
+      - Engine: api/quantum.md
+      - Circuits: api/circuit.md
+      - Results: api/result.md

@@ -1,3 +1,5 @@
-# Result API
+# Quantum results
 
-::: planck_sdk.result
+Import this class from `planck_sdk.quantum`.
+
+::: planck_sdk.quantum.result.ExecutionResult

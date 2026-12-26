@@ -1,38 +1,72 @@
-# Welcome to Planck SDK
+# Planck SDK
 
-The **Planck Python SDK** allows you to seamlessly integrate your Python applications with the Planck Quantum Software-as-a-Service (QSaaS) platform. With it, you can design, compile, transpile, simulate, and execute quantum circuits on world-class HPC simulation backends and Quantum Processing Units (QPUs).
+The official Python SDK for the **Planck Hybrid Computing Digital Twins Platform**.
+Use it to measure and optimize collateral allocation, RFQ execution and portfolio risk
+from a notebook or any Python program.
+
+You create a digital twin, run it on your data or on a demo snapshot, and read typed
+results. A low-level quantum engine is also available for
+[advanced use](api/quantum.md).
 
 ## Installation
 
-The SDK requires Python 3.9+.
+The SDK requires Python 3.8 or later and has no dependencies.
 
 ```bash
-pip install planck-sdk
+pip install planck_sdk
 ```
 
-## Quick Start
+## Get an API key
+
+1. Sign in at [www.plancktechnologies.xyz](https://www.plancktechnologies.xyz).
+2. Go to **Settings → API Keys** and generate a key. It is only shown once.
+3. Store it outside your source code, for example in the environment variable
+   `PLANCK_API_KEY`.
+
+## Quick start
 
 ```python
-from planck_sdk.client import PlanckUser
+import os
+from planck_sdk import PlanckUser
 
-# Initialize the client
-client = PlanckUser(api_key="sk_your_api_key_here")
+user = PlanckUser(api_key=os.environ["PLANCK_API_KEY"])
 
-# Run a VQE job with input data
-result = client.run(
-    data=[0.1, 0.2, 0.5, 0.9],
-    algorithm="vqe",
-    backend="hpc_gpu"
+# The modules that the server offers
+for module in user.list_modules():
+    print(module["id"], "-", module["name"])
+
+twin = user.create_twin(
+    module_id="collateral-liquidity",
+    name="My first collateral twin",
 )
 
-print(result.overview)
-result.plot_histogram()
+# Run it on the built-in synthetic demo snapshot
+run = user.run_twin(twin_id=twin["id"], use_demo=True)
+
+print(run.status)
+print(run.is_synthetic)  # True for demo data
+print(run.kpis)
+print(run.comparison.baseline_name, "→", run.comparison.planck_result)
+print(run.comparison.delta, run.comparison.delta_unit)
 ```
 
-## Features
+To use your own data, pass a `snapshot` instead of `use_demo`. Every result says whether
+it comes from synthetic demo data or from data that you supplied.
 
-- **End-to-End Execution**: Generate and simulate circuits with one call using `client.run()`.
-- **Digital Twins**: Seamless integration with ML-based error mitigation and recommendations.
-- **Detailed Results**: Rich result objects `ExecutionResult` and easy data visualization.
+## Limits
 
-Check out the [Client API Reference](api/client.md) to get started!
+The platform accepts one request every 3 seconds per user and up to 1 MB per request. The
+SDK waits between requests by itself. It raises an
+[`APIError`](api/exceptions.md) if the server still rejects one.
+
+## Quantum-inspired runs
+
+The optional `compute_mode="quantum-inspired"` is classical computation, such as simulated
+annealing. No quantum hardware is involved, and `run.solver_actual` names the solver that
+was used. Planck does not claim a quantum advantage.
+
+## Next steps
+
+- [Client](api/client.md): manage and run twins
+- [Twin results](api/twins.md): what a run returns
+- [Migrating from 1.x](migration.md)
