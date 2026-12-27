@@ -3,6 +3,17 @@
 Releases of the Python SDK. All versions are on
 [PyPI](https://pypi.org/project/planck_sdk/#history).
 
+## 2.0.2 (2026-12-26)
+
+- The links on the PyPI page lead to this documentation.
+- `install.py` installs from PyPI only.
+
+The platform changed at the same time, for all 2.x versions:
+
+- Demo runs work without a `scenario` for every module.
+- Amounts have the currency of your snapshot. Before, they were always labeled EUR.
+- RFQ snapshots accept an optional `currency`.
+
 ## 2.0.1 (2026-12-25)
 
 - Corrected the package description on PyPI.

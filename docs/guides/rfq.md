@@ -8,6 +8,7 @@ them by the price after fees, because the best headline price is not always the 
 ```python
 snapshot = {
     "asOf": "2026-01-15T12:00:00Z",
+    "currency": "EUR",
     "side": "buy",
     "orderSize": 10_000,
     "quotes": [
@@ -34,14 +35,15 @@ print("Net cost:", run.result["netCost"])
 print("Best headline price:", run.result["benchmarkNetCost"])
 ```
 
-With the demo data, use a decision time within its quotes, such as
-`"2026-09-19T12:00:30Z"`.
+With the demo data, you can leave out the scenario. If you set `decisionTime`, use a time
+within its quotes, such as `"2026-09-19T12:00:30Z"`.
 
 ## Snapshot
 
 | Field | Content |
 |---|---|
 | `asOf` | Time of the data |
+| `currency` | Optional. Three-letter code, used to label amounts |
 | `side` | `"buy"` or `"sell"` |
 | `orderSize` | Size of the order, above 0 |
 | `quotes` | 1 to 100 quotes |
@@ -62,7 +64,7 @@ Each quote:
 
 | Field | Content |
 |---|---|
-| `decisionTime` | **Required.** Only quotes that are valid at this time are used |
+| `decisionTime` | **Required** with your own data. Only quotes that are valid at this time are used |
 | `fixedVenue` | Venue that you normally use, for a second comparison |
 | `lotSize` | Quantum-inspired mode only. Default 1 |
 | `annealingIterations` | Quantum-inspired mode only: 200 to 20,000. Default 3000 |

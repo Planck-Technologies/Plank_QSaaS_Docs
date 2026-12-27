@@ -55,8 +55,8 @@ for entry in run.result["componentRisk"]:
 
 | Field | Content |
 |---|---|
-| `horizonDays` | **Required.** 1 to 252 days |
-| `confidenceLevel` | **Required.** Between 0.5 and 1, for example 0.99 |
+| `horizonDays` | **Required** with your own data. 1 to 252 days |
+| `confidenceLevel` | **Required** with your own data. Between 0.5 and 1, for example 0.99 |
 | `method` | `"historical"` (default) or `"monte-carlo"` |
 | `numScenarios` | 200 to 5000. Default 2000 |
 | `shocks` | Return added for each symbol, for example `{"STOCK_A": -0.1}` |

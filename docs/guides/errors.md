@@ -26,7 +26,7 @@ All of them can be imported from `planck_sdk` and are based on `PlanckError`.
 from planck_sdk import APIError, CircuitError, PlanckError
 
 try:
-    run = user.run_twin(module_id="risk-scenario", use_demo=True, scenario={})
+    run = user.run_twin(module_id="risk-scenario", use_demo=True)
 except CircuitError as error:
     print("Check the input:", error)
 except APIError as error:

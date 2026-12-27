@@ -30,10 +30,10 @@ run = user.run_twin(module_id="collateral-liquidity", use_demo=True)
 print(run.status, run.kpis)
 ```
 
-!!! warning "Some modules need a scenario"
-    `risk-scenario` needs `horizonDays` and `confidenceLevel`, and `execution-rfq` needs
-    `decisionTime`. This also applies to demo runs. Without them, the platform rejects the
-    run with "Invalid scenario".
+!!! note "Your own data needs a scenario"
+    Demo runs have default settings. With your own data, `risk-scenario` needs `horizonDays`
+    and `confidenceLevel`, and `execution-rfq` needs `decisionTime`. Without them, the
+    platform rejects the run with "Invalid scenario".
 
 ## Create and run a saved twin
 
@@ -104,8 +104,8 @@ if run.comparison:
     print(f"{c.metric}: {c.baseline_result:.2f} → {c.planck_result:.2f}")
 ```
 
-Amounts in `run.business` are labeled EUR. They are not converted, so read them in the
-currency of your snapshot.
+Amounts in `run.business` are in the currency of your snapshot. If an RFQ snapshot has no
+`currency`, they have no currency label.
 
 ## Reproduce a run
 
