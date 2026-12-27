@@ -1292,33 +1292,34 @@ them by the price after fees, because the best headline price is not always the 
 <h2 id="example-with-your-own-data">Example with your own data</h2>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">snapshot</span> <span class="o">=</span> <span class="p">{</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="s2">"asOf"</span><span class="p">:</span> <span class="s2">"2026-01-15T12:00:00Z"</span><span class="p">,</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="s2">"side"</span><span class="p">:</span> <span class="s2">"buy"</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="s2">"orderSize"</span><span class="p">:</span> <span class="mi">10_000</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="s2">"quotes"</span><span class="p">:</span> <span class="p">[</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>        <span class="p">{</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>            <span class="s2">"venue"</span><span class="p">:</span> <span class="s2">"VENUE_A"</span><span class="p">,</span> <span class="s2">"price"</span><span class="p">:</span> <span class="mf">10.00</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">4_000</span><span class="p">,</span> <span class="s2">"feeBps"</span><span class="p">:</span> <span class="mi">35</span><span class="p">,</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>            <span class="s2">"timestamp"</span><span class="p">:</span> <span class="s2">"2026-01-15T12:00:00Z"</span><span class="p">,</span> <span class="s2">"ttlMs"</span><span class="p">:</span> <span class="mi">60_000</span><span class="p">,</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>        <span class="p">},</span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>        <span class="p">{</span>
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>            <span class="s2">"venue"</span><span class="p">:</span> <span class="s2">"VENUE_B"</span><span class="p">,</span> <span class="s2">"price"</span><span class="p">:</span> <span class="mf">10.02</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">8_000</span><span class="p">,</span> <span class="s2">"feeBps"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span>
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>            <span class="s2">"timestamp"</span><span class="p">:</span> <span class="s2">"2026-01-15T12:00:00Z"</span><span class="p">,</span> <span class="s2">"ttlMs"</span><span class="p">:</span> <span class="mi">60_000</span><span class="p">,</span>
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>        <span class="p">},</span>
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    <span class="p">],</span>
-</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="p">}</span>
-</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="n">run</span> <span class="o">=</span> <span class="n">user</span><span class="o">.</span><span class="n">run_twin</span><span class="p">(</span>
-</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>    <span class="n">module_id</span><span class="o">=</span><span class="s2">"execution-rfq"</span><span class="p">,</span>
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>    <span class="n">snapshot</span><span class="o">=</span><span class="n">snapshot</span><span class="p">,</span>
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>    <span class="n">scenario</span><span class="o">=</span><span class="p">{</span><span class="s2">"decisionTime"</span><span class="p">:</span> <span class="s2">"2026-01-15T12:00:30Z"</span><span class="p">,</span> <span class="s2">"fixedVenue"</span><span class="p">:</span> <span class="s2">"VENUE_A"</span><span class="p">},</span>
-</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="p">)</span>
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>
-</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">run</span><span class="o">.</span><span class="n">result</span><span class="p">[</span><span class="s2">"allocations"</span><span class="p">]:</span>
-</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s2">"venue"</span><span class="p">],</span> <span class="n">a</span><span class="p">[</span><span class="s2">"size"</span><span class="p">],</span> <span class="n">a</span><span class="p">[</span><span class="s2">"netUnitPrice"</span><span class="p">])</span>
-</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Net cost:"</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">result</span><span class="p">[</span><span class="s2">"netCost"</span><span class="p">])</span>
-</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Best headline price:"</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">result</span><span class="p">[</span><span class="s2">"benchmarkNetCost"</span><span class="p">])</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="s2">"currency"</span><span class="p">:</span> <span class="s2">"EUR"</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="s2">"side"</span><span class="p">:</span> <span class="s2">"buy"</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="s2">"orderSize"</span><span class="p">:</span> <span class="mi">10_000</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="s2">"quotes"</span><span class="p">:</span> <span class="p">[</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        <span class="p">{</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>            <span class="s2">"venue"</span><span class="p">:</span> <span class="s2">"VENUE_A"</span><span class="p">,</span> <span class="s2">"price"</span><span class="p">:</span> <span class="mf">10.00</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">4_000</span><span class="p">,</span> <span class="s2">"feeBps"</span><span class="p">:</span> <span class="mi">35</span><span class="p">,</span>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>            <span class="s2">"timestamp"</span><span class="p">:</span> <span class="s2">"2026-01-15T12:00:00Z"</span><span class="p">,</span> <span class="s2">"ttlMs"</span><span class="p">:</span> <span class="mi">60_000</span><span class="p">,</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>        <span class="p">},</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>        <span class="p">{</span>
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>            <span class="s2">"venue"</span><span class="p">:</span> <span class="s2">"VENUE_B"</span><span class="p">,</span> <span class="s2">"price"</span><span class="p">:</span> <span class="mf">10.02</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">8_000</span><span class="p">,</span> <span class="s2">"feeBps"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>            <span class="s2">"timestamp"</span><span class="p">:</span> <span class="s2">"2026-01-15T12:00:00Z"</span><span class="p">,</span> <span class="s2">"ttlMs"</span><span class="p">:</span> <span class="mi">60_000</span><span class="p">,</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>        <span class="p">},</span>
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    <span class="p">],</span>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="p">}</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="n">run</span> <span class="o">=</span> <span class="n">user</span><span class="o">.</span><span class="n">run_twin</span><span class="p">(</span>
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>    <span class="n">module_id</span><span class="o">=</span><span class="s2">"execution-rfq"</span><span class="p">,</span>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>    <span class="n">snapshot</span><span class="o">=</span><span class="n">snapshot</span><span class="p">,</span>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>    <span class="n">scenario</span><span class="o">=</span><span class="p">{</span><span class="s2">"decisionTime"</span><span class="p">:</span> <span class="s2">"2026-01-15T12:00:30Z"</span><span class="p">,</span> <span class="s2">"fixedVenue"</span><span class="p">:</span> <span class="s2">"VENUE_A"</span><span class="p">},</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="p">)</span>
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">run</span><span class="o">.</span><span class="n">result</span><span class="p">[</span><span class="s2">"allocations"</span><span class="p">]:</span>
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="s2">"venue"</span><span class="p">],</span> <span class="n">a</span><span class="p">[</span><span class="s2">"size"</span><span class="p">],</span> <span class="n">a</span><span class="p">[</span><span class="s2">"netUnitPrice"</span><span class="p">])</span>
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Net cost:"</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">result</span><span class="p">[</span><span class="s2">"netCost"</span><span class="p">])</span>
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Best headline price:"</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">result</span><span class="p">[</span><span class="s2">"benchmarkNetCost"</span><span class="p">])</span>
 </span></code></pre></div>
-<p>With the demo data, use a decision time within its quotes, such as
-<code>"2026-09-19T12:00:30Z"</code>.</p>
+<p>With the demo data, you can leave out the scenario. If you set <code>decisionTime</code>, use a time
+within its quotes, such as <code>"2026-09-19T12:00:30Z"</code>.</p>
 <h2 id="snapshot">Snapshot</h2>
 <table>
 <thead>
@@ -1331,6 +1332,10 @@ them by the price after fees, because the best headline price is not always the 
 <tr>
 <td><code>asOf</code></td>
 <td>Time of the data</td>
+</tr>
+<tr>
+<td><code>currency</code></td>
+<td>Optional. Three-letter code, used to label amounts</td>
 </tr>
 <tr>
 <td><code>side</code></td>
@@ -1396,7 +1401,7 @@ them by the price after fees, because the best headline price is not always the 
 <tbody>
 <tr>
 <td><code>decisionTime</code></td>
-<td><strong>Required.</strong> Only quotes that are valid at this time are used</td>
+<td><strong>Required</strong> with your own data. Only quotes that are valid at this time are used</td>
 </tr>
 <tr>
 <td><code>fixedVenue</code></td>

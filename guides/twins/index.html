@@ -1372,11 +1372,11 @@ definition that you create from a module and can run many times. A <strong>run</
 <div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">run</span> <span class="o">=</span> <span class="n">user</span><span class="o">.</span><span class="n">run_twin</span><span class="p">(</span><span class="n">module_id</span><span class="o">=</span><span class="s2">"collateral-liquidity"</span><span class="p">,</span> <span class="n">use_demo</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">run</span><span class="o">.</span><span class="n">status</span><span class="p">,</span> <span class="n">run</span><span class="o">.</span><span class="n">kpis</span><span class="p">)</span>
 </span></code></pre></div>
-<div class="admonition warning">
-<p class="admonition-title">Some modules need a scenario</p>
-<p><code>risk-scenario</code> needs <code>horizonDays</code> and <code>confidenceLevel</code>, and <code>execution-rfq</code> needs
-<code>decisionTime</code>. This also applies to demo runs. Without them, the platform rejects the
-run with "Invalid scenario".</p>
+<div class="admonition note">
+<p class="admonition-title">Your own data needs a scenario</p>
+<p>Demo runs have default settings. With your own data, <code>risk-scenario</code> needs <code>horizonDays</code>
+and <code>confidenceLevel</code>, and <code>execution-rfq</code> needs <code>decisionTime</code>. Without them, the
+platform rejects the run with "Invalid scenario".</p>
 </div>
 <h2 id="create-and-run-a-saved-twin">Create and run a saved twin</h2>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">twin</span> <span class="o">=</span> <span class="n">user</span><span class="o">.</span><span class="n">create_twin</span><span class="p">(</span>
@@ -1479,8 +1479,8 @@ and configuration, but never data, results or keys.</p>
 </span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    <span class="n">c</span> <span class="o">=</span> <span class="n">run</span><span class="o">.</span><span class="n">comparison</span>
 </span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">metric</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">baseline_result</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> → </span><span class="si">{</span><span class="n">c</span><span class="o">.</span><span class="n">planck_result</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </span></code></pre></div>
-<p>Amounts in <code>run.business</code> are labeled EUR. They are not converted, so read them in the
-currency of your snapshot.</p>
+<p>Amounts in <code>run.business</code> are in the currency of your snapshot. If an RFQ snapshot has no
+<code>currency</code>, they have no currency label.</p>
 <h2 id="reproduce-a-run">Reproduce a run</h2>
 <p>A run with the same snapshot, scenario and <code>seed</code> gives the same result. If you leave out
 the seed, the platform derives it from the snapshot. <code>run.seed</code> tells you which one was
